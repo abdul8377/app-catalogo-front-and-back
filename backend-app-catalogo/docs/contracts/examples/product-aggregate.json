@@ -1,0 +1,159 @@
+{
+  "productId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+  "code": "FAM-001",
+  "name": "Producto de ejemplo",
+  "description": "Producto sincronizado desde SQLite con sus proyecciones completas.",
+  "company": "Empresa",
+  "companyId": "cccccccc-cccc-4ccc-8ccc-cccccccccccc",
+  "brand": "Marca",
+  "brandId": "dddddddd-dddd-4ddd-8ddd-dddddddddddd",
+  "category": "Categoría",
+  "categoryId": "eeeeeeee-eeee-4eee-8eee-eeeeeeeeeeee",
+  "subcategory": "Subcategoría",
+  "subcategoryId": "ffffffff-ffff-4fff-8fff-ffffffffffff",
+  "productType": "SINGLE",
+  "status": "ACTIVE",
+  "attributes": {
+    "Material": {
+      "value": "Acero",
+      "unit": ""
+    }
+  },
+  "variants": [
+    {
+      "id": "12121212-1212-4212-8212-121212121212",
+      "sku": "SKU-001",
+      "supplierCode": "",
+      "shortName": "Producto",
+      "status": "ACTIVE",
+      "attributes": {}
+    }
+  ],
+  "presentations": [
+    {
+      "id": "13131313-1313-4313-8313-131313131313",
+      "sku": "SKU-001",
+      "name": "Unidad",
+      "equivalence": 1,
+      "baseUnit": "UND",
+      "minimumSale": 1,
+      "purchaseIncrement": 1,
+      "allowsDecimals": false,
+      "status": "ACTIVE"
+    }
+  ],
+  "prices": [
+    {
+      "sku": "SKU-001",
+      "variantId": "12121212-1212-4212-8212-121212121212",
+      "priceList": "General",
+      "priceListId": "14141414-1414-4414-8414-141414141414",
+      "presentation": "Unidad",
+      "presentationId": "13131313-1313-4313-8313-131313131313",
+      "currency": "PEN",
+      "taxRate": 18,
+      "price": 10,
+      "quoteRequired": false,
+      "configuration": "precio_fijo"
+    }
+  ],
+  "images": [
+    {
+      "id": "99999999-9999-4999-8999-999999999999",
+      "sku": "",
+      "storageKey": "files/99999999-9999-4999-8999-999999999999/content",
+      "url": "/public/files/99999999-9999-4999-8999-999999999999",
+      "type": "PRODUCT",
+      "primary": true
+    }
+  ],
+  "familyAxes": [
+    {
+      "producto_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+      "categoria_atributo_id": "15151515-1515-4515-8515-151515151515",
+      "orden": 0
+    }
+  ],
+  "attributeValues": [
+    {
+      "id": "16161616-1616-4616-8616-161616161616",
+      "producto_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+      "variante_id": null,
+      "categoria_atributo_id": "15151515-1515-4515-8515-151515151515",
+      "valor_texto": "Acero",
+      "valor_normalizado": "acero"
+    }
+  ],
+  "attributeOptions": [
+    {
+      "producto_atributo_id": "16161616-1616-4616-8616-161616161616",
+      "categoria_atributo_id": "15151515-1515-4515-8515-151515151515",
+      "opcion_id": "17171717-1717-4717-8717-171717171717"
+    }
+  ],
+  "salesConfiguration": {
+    "presentations": [
+      {
+        "id": "13131313-1313-4313-8313-131313131313",
+        "name": "Unidad",
+        "base_unit": "UND",
+        "equivalent_to": 1,
+        "minimum_order": 1,
+        "purchase_increment": 1,
+        "allows_decimals": false,
+        "assigned_variant_ids": [
+          "12121212-1212-4212-8212-121212121212"
+        ],
+        "default_variant_ids": [],
+        "variant_rules": []
+      }
+    ],
+    "uses_logistics_packages": false,
+    "logistics_packages": [],
+    "has_product_content": false,
+    "content_items": []
+  },
+  "pricingConfiguration": {
+    "lists": [
+      {
+        "id": "14141414-1414-4414-8414-141414141414",
+        "name": "General",
+        "currency_code": "PEN",
+        "includes_igv": true,
+        "valid_from": "2026-05-01",
+        "valid_until": null
+      }
+    ],
+    "prices": [
+      {
+        "list_id": "14141414-1414-4414-8414-141414141414",
+        "variant_id": "12121212-1212-4212-8212-121212121212",
+        "presentation_id": "13131313-1313-4313-8313-131313131313",
+        "configuration": "fixed",
+        "fixed_price": 10,
+        "ranges": []
+      }
+    ],
+    "sellable_combinations": [
+      {
+        "variant_id": "12121212-1212-4212-8212-121212121212",
+        "variant_label": "Producto",
+        "presentation_id": "13131313-1313-4313-8313-131313131313",
+        "presentation_label": "Unidad",
+        "base_unit": "UND",
+        "equivalent_to_base_unit": 1,
+        "minimum_order": 1,
+        "purchase_increment": 1
+      }
+    ]
+  },
+  "imageConfiguration": {
+    "remote_images": [
+      {
+        "id": "99999999-9999-4999-8999-999999999999",
+        "storageKey": "files/99999999-9999-4999-8999-999999999999/content",
+        "primary": true
+      }
+    ]
+  }
+}

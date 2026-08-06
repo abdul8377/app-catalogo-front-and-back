@@ -1,0 +1,12 @@
+export 'dashboard_actividad.dart';
+export 'dashboard_cliente.dart';
+export 'dashboard_cotizacion.dart';
+export 'dashboard_faltante.dart';
+export 'dashboard_filtro.dart';
+export 'dashboard_hoja_activa.dart';
+export 'dashboard_pedido_listo.dart';
+export 'dashboard_pedido_reciente.dart';
+export 'dashboard_producto_top.dart';
+export 'dashboard_resumen.dart';
+export 'dashboard_sincronizacion.dart';
+export 'dashboard_sync_pendiente.dart';
